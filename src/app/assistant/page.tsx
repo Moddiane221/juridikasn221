@@ -1,6 +1,6 @@
 import Assistant from "@/components/Assistant";
 
-export const metadata = { title: "JURIDIKA ASSISTANT" };
+export const metadata = { title: "123JURISTE ASSISTANT" };
 
 export default function AssistantPage({ searchParams }: { searchParams: { q?: string } }) {
   return (

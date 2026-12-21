@@ -4,7 +4,7 @@ export default function WhatsAppFloat() {
   return (
     <div className="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-2">
       <a
-        href={whatsappUrl("Bonjour JURIDIKA, j'ai besoin d'aide.")}
+        href={whatsappUrl("Bonjour 123JURISTE, j'ai besoin d'aide.")}
         className="hidden rounded-full bg-white px-4 py-2 text-sm font-semibold text-forest shadow-lg ring-1 ring-slate-200 sm:block"
       >
         Besoin d&apos;aide ?
@@ -13,7 +13,7 @@ export default function WhatsAppFloat() {
         href={whatsappUrl()}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Écrire à JURIDIKA sur WhatsApp"
+        aria-label="Écrire à 123JURISTE sur WhatsApp"
         className="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] shadow-xl transition hover:scale-105 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald/40"
       >
         <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true">

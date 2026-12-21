@@ -65,7 +65,7 @@ export async function createCheckout(args: {
   const common = {
     amount: args.amountFcfa,
     customer_number: normalizePhone(args.customerNumber),
-    description: `JURIDIKA dossier ${args.caseNumber}`,
+    description: `123JURISTE dossier ${args.caseNumber}`,
     callback_success: args.returnUrl,
     callback_cancel: args.cancelUrl,
   };

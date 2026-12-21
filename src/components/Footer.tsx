@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="md:col-span-2">
           <Logo light />
           <p className="mt-4 max-w-md text-sm leading-relaxed">
-            Votre problème juridique, notre expertise. JURIDIKA met en relation particuliers, entrepreneurs et entreprises
+            Votre problème juridique, notre expertise. 123JURISTE met en relation particuliers, entrepreneurs et entreprises
             avec des juristes, conseillers juridiques et avocats partenaires au Sénégal.
           </p>
           <a href={whatsappUrl()} className="btn-primary mt-5">Écrire sur WhatsApp</a>
@@ -36,7 +36,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10 py-5 text-center text-xs text-slate-400">
-        © {new Date().getFullYear()} JURIDIKA. JURIDIKA est une plateforme de mise en relation et n&apos;est pas un cabinet d&apos;avocats.
+        © {new Date().getFullYear()} 123JURISTE. 123JURISTE est une plateforme de mise en relation et n&apos;est pas un cabinet d&apos;avocats.
       </div>
     </footer>
   );

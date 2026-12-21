@@ -5,7 +5,7 @@ export const metadata = { title: "Contact" };
 export default function Contact({ searchParams }: { searchParams: { objet?: string } }) {
   const devis = searchParams.objet?.startsWith("devis");
   const msg = devis
-    ? "Bonjour JURIDIKA, je souhaite obtenir un devis pour une prestation juridique."
+    ? "Bonjour 123JURISTE, je souhaite obtenir un devis pour une prestation juridique."
     : undefined;
   return (
     <div className="container-x max-w-2xl py-10">

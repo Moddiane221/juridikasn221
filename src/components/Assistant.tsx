@@ -41,7 +41,7 @@ export default function Assistant({ initial = "" }: { initial?: string }) {
 
   return (
     <div className="card">
-      <h2 className="text-2xl">JURIDIKA ASSISTANT</h2>
+      <h2 className="text-2xl">123JURISTE ASSISTANT</h2>
       <p className="mt-1 text-sm text-slate-600">Décrivez votre situation avec vos mots. L&apos;assistant vous oriente vers la bonne prestation.</p>
       <textarea
         className="input mt-4 min-h-[110px]" value={text} onChange={(e) => setText(e.target.value)}

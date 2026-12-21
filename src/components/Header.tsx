@@ -39,7 +39,7 @@ export default async function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="container-x flex h-16 items-center justify-between gap-4">
-        <Link href="/" aria-label="JURIDIKA, accueil"><Logo /></Link>
+        <Link href="/" aria-label="123JURISTE, accueil"><Logo /></Link>
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Navigation principale">
           {NAV.map(([href, label]) => (
             <Link key={href} href={href} className="text-sm font-semibold text-slate-700 hover:text-emerald-700">{label}</Link>

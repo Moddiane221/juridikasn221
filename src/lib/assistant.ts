@@ -15,7 +15,7 @@ export type AssistantAnswer = {
 };
 
 const NOTE =
-  "JURIDIKA ASSISTANT est un outil d'orientation. Il n'est pas un avocat, ne garantit aucun résultat judiciaire et ses indications doivent être vérifiées par un professionnel qualifié.";
+  "123JURISTE ASSISTANT est un outil d'orientation. Il n'est pas un avocat, ne garantit aucun résultat judiciaire et ses indications doivent être vérifiées par un professionnel qualifié.";
 
 const FOLLOWUPS: Record<string, { q: string[]; docs: string[] }> = {
   famille: {

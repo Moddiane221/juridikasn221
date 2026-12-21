@@ -1,4 +1,4 @@
-# JURIDIKA
+# 123JURISTE
 
 Plateforme LegalTech pour le Sénégal. Next.js 14 (App Router) + Tailwind + Supabase (PostgreSQL, Auth, Storage privé).
 Slogan : « Votre problème juridique, notre expertise. »
@@ -10,7 +10,7 @@ Slogan : « Votre problème juridique, notre expertise. »
 - Paiement : Wave, Orange Money, carte via un prestataire agréé (adaptateur à brancher), webhook signé, reçu, blocage du dossier tant que le paiement n'est pas confirmé.
 - Espace juriste et avocat : candidature, validation par l'administrateur, dossiers affectés, messages, documents finaux, statuts.
 - Administration : statistiques, affectation manuelle ou automatique, validation des professionnels, tarifs modifiables, remboursements, réclamations, export CSV.
-- JURIDIKA ASSISTANT : orientation par mots-clés (catégorie, questions, documents, tarif). Il ne se présente jamais comme avocat.
+- 123JURISTE ASSISTANT : orientation par mots-clés (catégorie, questions, documents, tarif). Il ne se présente jamais comme avocat.
 - WhatsApp flottant (+221 77 407 55 93) et bouton « Besoin d'aide ? ».
 - Sécurité : Row Level Security sur toutes les tables, stockage privé, journal d'audit, rôles attribués uniquement par l'administrateur, montants calculés côté serveur.
 
@@ -32,16 +32,16 @@ Slogan : « Votre problème juridique, notre expertise. »
 4. **Test** : avec une clé `sk_test_`, UnitechPay affiche un écran de succès/échec simulé et aucun argent ne bouge. Vérifiez que le dossier passe de « En attente de paiement » à « En attente d'affectation » et qu'un reçu apparaît dans « Mes factures ».
 5. **Production** : remplacez par la clé de production et faites un premier paiement réel de faible montant.
 
-Fonctionnement : le client saisit son numéro Wave ou Orange Money, JURIDIKA appelle `create_wave_payment` ou `create_orange_maxit` avec le montant lu en base (jamais celui du navigateur), puis redirige vers `payment_url`. À la réception du webhook (`payment_completed`), la signature est vérifiée, le statut est revérifié auprès de l'API UnitechPay (`action=transaction`), le montant est comparé, puis le dossier est ouvert. Le paiement par carte n'est pas proposé : UnitechPay ne le documente pas.
+Fonctionnement : le client saisit son numéro Wave ou Orange Money, 123JURISTE appelle `create_wave_payment` ou `create_orange_maxit` avec le montant lu en base (jamais celui du navigateur), puis redirige vers `payment_url`. À la réception du webhook (`payment_completed`), la signature est vérifiée, le statut est revérifié auprès de l'API UnitechPay (`action=transaction`), le montant est comparé, puis le dossier est ouvert. Le paiement par carte n'est pas proposé : UnitechPay ne le documente pas.
 
 ## 1. Mettre le code sur GitHub
 
 ```bash
 git init
 git add .
-git commit -m "JURIDIKA v1"
+git commit -m "123JURISTE v1"
 git branch -M main
-git remote add origin https://github.com/<votre-compte>/juridika.git
+git remote add origin https://github.com/<votre-compte>/123juriste.git
 git push -u origin main
 ```
 

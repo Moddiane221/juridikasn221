@@ -54,7 +54,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <Link href="/assistant" className="btn-green mt-8">Essayer JURIDIKA ASSISTANT</Link>
+          <Link href="/assistant" className="btn-green mt-8">Essayer 123JURISTE ASSISTANT</Link>
         </div>
       </section>
     </>

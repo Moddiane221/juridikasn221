@@ -22,6 +22,6 @@ export async function GET(req: Request) {
   const head = rows[0] ? Object.keys(rows[0]) : [];
   const csv = [head.join(","), ...rows.map((r: any) => head.map((h) => esc(r[h])).join(","))].join("\n");
   return new NextResponse("\uFEFF" + csv, {
-    headers: { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": `attachment; filename="juridika-${type}.csv"` },
+    headers: { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": `attachment; filename="123juriste-${type}.csv"` },
   });
 }

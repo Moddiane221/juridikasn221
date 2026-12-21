@@ -19,7 +19,7 @@ export function Logo({ light = false }: { light?: boolean }) {
     <span className="inline-flex items-center gap-2.5">
       <LogoMark />
       <span className={`font-display text-2xl font-bold tracking-wide ${light ? "text-white" : "text-forest"}`}>
-        JURID<span className="text-gold">IKA</span>
+        <span className="text-gold">123</span>JURISTE
       </span>
     </span>
   );

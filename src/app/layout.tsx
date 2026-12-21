@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 export const metadata: Metadata = {
-  title: { default: "JURIDIKA – Votre problème juridique, notre expertise.", template: "%s | JURIDIKA" },
+  title: { default: "123JURISTE – Votre problème juridique, notre expertise.", template: "%s | 123JURISTE" },
   description:
     "Divorce, création d'entreprise, litiges, contrats et démarches administratives : trouvez un professionnel qualifié au Sénégal.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),

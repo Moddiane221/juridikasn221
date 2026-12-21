@@ -126,6 +126,6 @@ export const CASE_STATUSES = [
 export const statusLabel = (s: string) => CASE_STATUSES.find(([k]) => k === s)?.[1] ?? s;
 
 export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "221774075593";
-export const WHATSAPP_MESSAGE = "Bonjour JURIDIKA, je souhaite obtenir des informations concernant un service juridique.";
+export const WHATSAPP_MESSAGE = "Bonjour 123JURISTE, je souhaite obtenir des informations concernant un service juridique.";
 export const whatsappUrl = (msg = WHATSAPP_MESSAGE) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
