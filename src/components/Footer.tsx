@@ -21,6 +21,7 @@ export default function Footer() {
             <li><Link href="/tarifs">Tarifs</Link></li>
             <li><Link href="/comment-ca-marche">Comment ça marche</Link></li>
             <li><Link href="/professionnels">Nos professionnels</Link></li>
+            <li><Link href="/inscription-expert">Devenir expert</Link></li>
             <li><Link href="/a-propos">À propos</Link></li>
             <li><Link href="/faq">FAQ</Link></li>
             <li><Link href="/contact">Contact</Link></li>

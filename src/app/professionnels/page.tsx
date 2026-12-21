@@ -26,7 +26,7 @@ export default async function Pros() {
           ))}
         </div>
       )}
-      <Link href="/professionnels/candidature" className="btn-outline mt-8">Rejoindre le réseau</Link>
+      <Link href="/inscription-expert" className="btn-outline mt-8">Rejoindre le réseau</Link>
     </div>
   );
 }
